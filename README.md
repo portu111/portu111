@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-📱 Currently learning React Native to build beautiful mobile
+📱 Currently learning React Native to build beautiful mobile apps
 <!--
 **portu111/portu111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
